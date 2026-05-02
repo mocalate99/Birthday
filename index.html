@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Gift 🎁</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BACKGROUND ANIMATIONS -->
+  <div class="floating-bg">
+    <span>🐻</span>
+    <span>🐱</span>
+    <span>🐰</span>
+    <span>🦊</span>
+    <span>🐼</span>
+    <span>🐨</span>
+    <span>🦁</span>
+    <span>🐸</span>
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div class="card" id="gameScreen">
+    <h1>🎮 Mini Game</h1>
+    <p class="subtitle">Jawab pertanyaan lucu ini untuk membuka hadiah 🎁</p>
+
+    <div class="progress-bar">
+      <div id="progressFill"></div>
+    </div>
+
+    <h2 id="questionText"></h2>
+
+    <div class="options">
+      <button class="optionBtn"></button>
+      <button class="optionBtn"></button>
+      <button class="optionBtn"></button>
+    </div>
+
+    <p id="gameMessage"></p>
+  </div>
+
+  <!-- LOGIN SCREEN -->
+  <div class="card hidden" id="loginScreen">
+    <h1>🔒 Secret Login</h1>
+    <p class="subtitle">Masukkan nama dan password untuk lanjut 🎀</p>
+
+    <input type="text" id="nameInput" placeholder="Nama kamu...">
+    <input type="password" id="passInput" placeholder="Password rahasia...">
+
+    <button id="loginBtn">Masuk 🚪</button>
+    <p id="loginMessage"></p>
+  </div>
+
+  <!-- BIRTHDAY SCREEN -->
+  <div class="card hidden" id="birthdayScreen">
+    <h1 id="typing-text"></h1>
+
+    <button id="surpriseBtn">Klik untuk Kejutan 🎁</button>
+
+    <div id="surpriseBox" class="hidden">
+      <h2>🎂 HAPPY BIRTHDAY 🎉</h2>
+      <p id="finalMessage"></p>
+      <p class="small">💻 dibuat khusus oleh programmer 😎</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
